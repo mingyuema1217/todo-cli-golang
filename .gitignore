@@ -1,0 +1,9 @@
+# Binary
+todo-cli
+todo
+
+# Local data
+data/todos.json
+
+# macOS
+.DS_Store
